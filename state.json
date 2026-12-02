@@ -1,5 +1,9 @@
 {
   "accounts": {
+    "act_1001038133808501": {
+      "name": "Teriaq Primary",
+      "status": 1
+    },
     "act_1022085331321637": {
       "name": "Mohammed Bedier",
       "status": 2
@@ -22,6 +26,10 @@
     },
     "act_1166696971605528": {
       "name": "EVA Senses",
+      "status": 1
+    },
+    "act_1174563773676696": {
+      "name": "Oncology | 09May24",
       "status": 1
     },
     "act_1230364168393003": {
@@ -114,6 +122,10 @@
     },
     "act_319577247509396": {
       "name": "319577247509396",
+      "status": 1
+    },
+    "act_352443870634761": {
+      "name": "Teriaq - USD",
       "status": 1
     },
     "act_359744324907950": {
